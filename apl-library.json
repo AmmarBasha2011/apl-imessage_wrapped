@@ -1,20 +1,20 @@
 {
-  "name": "imessage_wrapped",
-  "package": "imessage-wrapped",
-  "version": "1.0.0",
-  "title": "مكتبة imessage_wrapped — مكتبة imessage_wrapped للغة APL للغة APL",
-  "description": "مكتبة imessage_wrapped للغة APL. كلمات عربية للغة APL تلف حزمة imessage_wrapped.",
-  "entry": "imessage_wrapped_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "imessage-wrapped"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "imessage_wrapped"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-imessage_wrapped"
+ "name": "imessage_wrapped",
+ "package": "imessage-wrapped",
+ "version": "1.0.0",
+ "title": "مكتبة imessage_wrapped للغة APL",
+ "description": "مكتبة imessage_wrapped للغة APL. كلمات عربية للغة APL تلف حزمة imessage_wrapped.",
+ "entry": "imessage_wrapped_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "imessage-wrapped"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "imessage_wrapped"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-imessage_wrapped"
 }
